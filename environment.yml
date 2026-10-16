@@ -1,0 +1,11 @@
+name: norovirus_genotyper
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - blast
+  - pandas
+  - openpyxl

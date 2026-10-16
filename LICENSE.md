@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+closest_refs_ORF1.tsv
+closest_refs_ORF1_Genotype.tsv
+closest_refs_ORF2.tsv
+closest_refs_ORF2_Genotype.tsv
+final_ORF1_ORF2_table.tsv
